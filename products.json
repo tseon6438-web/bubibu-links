@@ -4,9 +4,31 @@
     "channel": "https://www.youtube.com/@BuBiBu-u6h",
     "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     "priceNotice": "가격·할인율·재고는 쇼츠 공개 및 확인 시점 기준이며 예고 없이 변동될 수 있습니다. 구매 전 쿠팡 상품 페이지에서 최신 정보를 확인해 주세요.",
-    "updated": "2026-12-18"
+    "updated": "2026-12-19"
   },
   "products": [
+    {
+      "no": 6,
+      "label": "6호 쇼츠",
+      "name": "퓨어르 국산 전자레인지 파스타 쿠커 BPA Free, 1개, 화이트",
+      "short": "28×13×10cm · PP 재질 · 국내 생산 · BPA Free · 물 양·면 양 눈금 1~3인분 · 물 빼기 홀 · 800W 기준 1인분 60g/600ml 약 10분",
+      "price": "9,900원",
+      "priceMeta": "쿠팡 표시 정가 27,900원 기준 64% 할인(쇼츠 기준)",
+      "url": "https://link.coupang.com/a/jAmX0PwGXc",
+      "image": "img/06_pasta_cooker.jpg",
+      "alt": "퓨어르 국산 전자레인지 파스타 쿠커 BPA Free, 1개, 화이트",
+      "keywords": [
+        "파스타쿠커",
+        "전자레인지파스타",
+        "파스타",
+        "퓨어르",
+        "라면",
+        "주방용품",
+        "자취템",
+        "1인가구"
+      ],
+      "published": "2026-12-19"
+    },
     {
       "no": 5,
       "label": "5호 쇼츠",
