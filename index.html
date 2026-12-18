@@ -168,6 +168,7 @@
       '</div>';
     a.dataset.hay = [p.no, '#' + p.no, p.no + '호', p.label, p.name, p.short, (p.keywords || []).join(' '), p.priceMeta]
       .join(' ').toLowerCase();
+    a.dataset.no = String(p.no);
     return a;
   }
 
@@ -191,7 +192,10 @@
     clearEl.classList.toggle('show', raw.length > 0);
     var shown = 0;
     Array.prototype.forEach.call(listEl.children, function (c) {
-      var ok = tokens.every(function (t) { return c.dataset.hay.indexOf(t) !== -1; });
+      var ok = tokens.every(function (t) {
+        if (/^[0-9]+$/.test(t)) return c.dataset.no === t;
+        return c.dataset.hay.indexOf(t) !== -1;
+      });
       c.hidden = !ok;
       if (ok) shown++;
     });
