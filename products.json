@@ -8,6 +8,28 @@
   },
   "products": [
     {
+      "no": 8,
+      "label": "8호 쇼츠",
+      "name": "맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터, 1개, 화이트",
+      "short": "단일 포트 최대 25W(PD 3.0·PPS) · USB-C 25W(Max) / USB-A 25W(Max) · 동시 충전 최대 15W · GaN 칩셋 · 보호 회로(과전류·과전압·과열) · KC 인증 R-R-0TL-RTL016PD25W1A, HU101317-24002 · 6개월 무상 A/S · 모델명 RTL016PD25W1A1CK",
+      "price": "3,990원",
+      "priceMeta": "쿠팡 표시 정가 12,000원 기준 와우할인 66% 적용(와우회원 기준 · 쇼츠 기준)",
+      "url": "https://link.coupang.com/a/jAu3pXKwOO",
+      "image": "img/08_gan_charger.jpg",
+      "alt": "맥스틸 25W GaN 2포트 PD PPS 초고속 충전기 C타입 USB 멀티 어댑터, 1개, 화이트",
+      "keywords": [
+        "GaN충전기",
+        "25W충전기",
+        "2포트충전기",
+        "맥스틸",
+        "PD충전기",
+        "PPS충전기",
+        "USB멀티충전기",
+        "충전기"
+      ],
+      "published": "2026-12-19"
+    },
+    {
       "no": 7,
       "label": "7호 쇼츠",
       "name": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 1개",
